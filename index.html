@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Day 019 - Background Switcher</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="center">
+
+    <!-- Radio inputs and labels -->
+    <input type="radio" id="check-1" name="rd" checked>
+    <label for="check-1" class="circle c1"></label>
+
+    <input type="radio" id="check-2" name="rd">
+    <label for="check-2" class="circle c2"></label>
+
+    <input type="radio" id="check-3" name="rd">
+    <label for="check-3" class="circle c3"></label>
+
+    <!-- Active sliding dot -->
+    <div class="dot"></div>
+
+    <!-- Background comes LAST -->
+    <div class="bg">
+      <div class="slide slide1"></div>
+      <div class="slide slide2"></div>
+      <div class="slide slide3"></div>
+    </div>
+
+  </div>
+</body>
+
+</html>
